@@ -28,6 +28,8 @@
   <img src="docs/readme/v3/hero.webp" alt="ytm-rs playing the cure by Olivia Rodrigo with synced lyrics in the Apple Music theme, in front of the Home page, with the mini player floating over both" width="100%">
 </p>
 
+> **Android:** this fork also carries a phone/TV app in [`android/`](android/README.md) — Kotlin + Compose on the same Rust engine, with its own build. It is based on [thanhhungtn1/ytm-rs-android](https://github.com/thanhhungtn1/ytm-rs-android) and licensed GPL-3.0 like the desktop app. The desktop app described below is unchanged by it.
+
 ## Why ytm-rs
 
 Most YouTube Music desktop apps are the website running in a hidden browser. ytm-rs draws everything itself, so it starts quickly, stays light and leaves your memory for everything else.
